@@ -1,0 +1,38 @@
+* {
+  font-family: "Nunito", sans-serif; 
+}
+
+form, p {
+  margin-left: 10px; 
+}
+
+button {
+  margin-bottom: 10px; 
+}
+
+h1 {
+  margin: 10px; 
+}
+
+.task-list-ul {
+  text-align: left
+}
+
+.error {
+  color: red; 
+}
+
+button {
+  background-color: rgb(214, 214, 214); 
+  border: 2px solid rgb(113, 113, 113); 
+  border-radius: 10px; 
+  padding: 5px; 
+}
+
+input {
+  border: 2px solid rgb(158, 158, 163); 
+  border-radius: 5px; 
+  padding: 5px; 
+  width: 200px; 
+  margin: 10px 10px; 
+}

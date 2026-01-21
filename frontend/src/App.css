@@ -1,0 +1,67 @@
+* {
+    font-family: "Nunito", sans-serif; 
+}
+
+form {
+    margin-left: 10px; 
+}
+
+button {
+    margin-bottom: 10px; 
+}
+
+h1 {
+    margin: 10px; 
+}
+
+.task-list-ul {
+    text-align: left
+}
+
+.username-form {
+    background: rgb(243, 243, 243); 
+    box-shadow: rgb(92, 92, 92); 
+    padding: 15px; 
+    border-radius: 10px; 
+    margin: 10px; 
+    width: 500px; 
+}
+
+.task-list {
+    background: rgb(243, 243, 243); 
+    box-shadow: rgb(92, 92, 92); 
+    padding: 15px; 
+    border-radius: 10px; 
+    border-radius: 10px; 
+    margin: 10px; 
+    width: 500px; 
+}
+
+.add-task {
+    background: rgb(243, 243, 243); 
+    box-shadow: rgb(92, 92, 92); 
+    padding: 15px; 
+    border-radius: 10px; 
+    border-radius: 10px; 
+    margin: 10px; 
+    width: 500px; 
+}
+
+.error {
+    color: red; 
+    margin-left: 10px; 
+}
+
+button {
+    background-color: rgb(185, 185, 185); 
+    border: 2px solid rgb(79, 79, 79); 
+    border-radius: 5px; 
+}
+
+input {
+    border: 2px solid rgb(158, 158, 163); 
+    border-radius: 5px; 
+    padding: 5px; 
+    width: 200px; 
+    margin: 10px 10px; 
+}
